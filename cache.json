@@ -123,5 +123,22 @@
   "name": "V\u00e9theuil",
   "privacy": {},
   "version": "0.1"
+ },
+ "816016616": {
+  "buildVersion": "10",
+  "bundleIdentifier": "com.sytsu.silverspot",
+  "entitlements": [
+   "com.apple.developer.kernel.extended-virtual-addressing",
+   "com.apple.developer.kernel.increased-memory-limit",
+   "get-task-allow"
+  ],
+  "icon": "icons/com.sytsu.silverspot-816016616.png",
+  "minOSVersion": "18.0",
+  "name": "Silverspot",
+  "privacy": {
+   "NSLocalNetworkUsageDescription": "BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.",
+   "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
+  },
+  "version": "0.1.721"
  }
 }
