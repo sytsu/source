@@ -5,7 +5,7 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.kdt.livecontainer-840917220.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.kdt.livecontainer-858998230.png",
   "apps": [
     {
       "name": "StikContainer",
@@ -13,7 +13,7 @@
       "developerName": "sytsu",
       "subtitle": "LiveContainer + SideStore with built-in StikJIT",
       "localizedDescription": "LiveContainer+SideStore nightly with built-in StikJIT JIT enabling, rebuilt automatically",
-      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.kdt.livecontainer-840917220.png",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.kdt.livecontainer-858998230.png",
       "tintColor": "#8E8E93",
       "category": "utilities",
       "website": "https://github.com/sytsu/StikContainer",
@@ -22,10 +22,10 @@
         {
           "version": "3.8.15",
           "buildVersion": "3.8.15",
-          "date": "2026-12-06T12:48:58Z",
-          "localizedDescription": "upstream: 5e25b29094b47cce3112de078d5cf63ac363bb8d\nupstream_version: 3.8.15\nstikjit: 2.0.1\n\nLiveContainer+SideStore nightly 3.8.15 (upstream commit 5e25b29) with the built-in StikJIT 2.0.1 JIT enabler.\n\nUnsigned. Sideload it over an existing LiveContainer with the same Apple ID to update in place.",
+          "date": "2026-12-10T06:23:10Z",
+          "localizedDescription": "upstream: 5e25b29094b47cce3112de078d5cf63ac363bb8d\nupstream_version: 3.8.15\nstikjit: 2.0.1\n\nLiveContainer+SideStore nightly 3.8.15 (upstream commit 5e25b29) with the built-in StikJIT 2.0.1 JIT enabler.\n\nUnsigned. Sideload it over an existing LiveContainer with the same Apple ID to update in place.\nBuilt locally with Xcode 27.1 on 2026-12-10 from stikcontainer/41a5e76.",
           "downloadURL": "https://github.com/sytsu/StikContainer/releases/download/nightly/StikContainer%2BSideStore.ipa",
-          "size": 23992691,
+          "size": 23993846,
           "minOSVersion": "15.0"
         }
       ],

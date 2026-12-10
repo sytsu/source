@@ -88,7 +88,7 @@
   },
   "version": "0.1.721"
  },
- "840917220": {
+ "858998230": {
   "buildVersion": "3.8.15",
   "bundleIdentifier": "com.kdt.livecontainer",
   "entitlements": [
@@ -100,7 +100,7 @@
    "get-task-allow",
    "keychain-access-groups"
   ],
-  "icon": "icons/com.kdt.livecontainer-840917220.png",
+  "icon": "icons/com.kdt.livecontainer-858998230.png",
   "minOSVersion": "15.0",
   "name": "LiveContainer",
   "privacy": {
