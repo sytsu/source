@@ -5,8 +5,60 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.kdt.livecontainer-858998230.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-865782207.png",
   "apps": [
+    {
+      "name": "Silverspot",
+      "bundleIdentifier": "com.sytsu.silverspot",
+      "developerName": "sytsu",
+      "subtitle": "Steam, on iOS.",
+      "localizedDescription": "Steam, on iOS.",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-865782207.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "website": "https://github.com/sytsu/Silverspot",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.1000",
+          "buildVersion": "59",
+          "date": "2026-12-11T14:37:27Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 8dc6b43442426c704fd85dc91cd75e4ea1c00542 on main.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.59/Silverspot.ipa",
+          "size": 269989694,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.1.721",
+          "buildVersion": "26",
+          "date": "2026-12-02T05:18:35Z",
+          "localizedDescription": "Silverspot on BCD 0.1.721, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 3a22401b8e81b3c7e30a2c2317db8bf1594fcb3a on main.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.721.26/Silverspot.ipa",
+          "size": 258153679,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.1.721",
+          "buildVersion": "10",
+          "date": "2026-12-01T05:58:52Z",
+          "localizedDescription": "Silverspot on BCD 0.1.721, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 16d19ba1596a27f60a51f8dfae27f0bd9da0438d on main.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.721.10/Silverspot.ipa",
+          "size": 235382009,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.",
+          "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
+        }
+      }
+    },
     {
       "name": "StikContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -71,49 +123,6 @@
           "NSSiriUsageDescription": "The guest app is requesting for this permission.",
           "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
-        }
-      }
-    },
-    {
-      "name": "Silverspot",
-      "bundleIdentifier": "com.sytsu.silverspot",
-      "developerName": "sytsu",
-      "subtitle": "Steam, on iOS.",
-      "localizedDescription": "Steam, on iOS.",
-      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-820737955.png",
-      "tintColor": "#8E8E93",
-      "category": "utilities",
-      "website": "https://github.com/sytsu/Silverspot",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.721",
-          "buildVersion": "26",
-          "date": "2026-12-02T05:18:35Z",
-          "localizedDescription": "Silverspot on BCD 0.1.721, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 3a22401b8e81b3c7e30a2c2317db8bf1594fcb3a on main.",
-          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.721.26/Silverspot.ipa",
-          "size": 258153679,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.721",
-          "buildVersion": "10",
-          "date": "2026-12-01T05:58:52Z",
-          "localizedDescription": "Silverspot on BCD 0.1.721, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 16d19ba1596a27f60a51f8dfae27f0bd9da0438d on main.",
-          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.721.10/Silverspot.ipa",
-          "size": 235382009,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.",
-          "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       }
     },
