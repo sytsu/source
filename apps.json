@@ -5,7 +5,7 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-865782207.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-871537594.png",
   "apps": [
     {
       "name": "Silverspot",
@@ -13,12 +13,39 @@
       "developerName": "sytsu",
       "subtitle": "Steam, on iOS.",
       "localizedDescription": "Steam, on iOS.",
-      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-865782207.png",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-871537594.png",
       "tintColor": "#8E8E93",
       "category": "utilities",
       "website": "https://github.com/sytsu/Silverspot",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.1.1000",
+          "buildVersion": "82",
+          "date": "2026-12-12T19:46:47Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 98ed9958054d62328999320f2b36954641e027a9 on main.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.82/Silverspot.ipa",
+          "size": 270149664,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.1.1000",
+          "buildVersion": "77",
+          "date": "2026-12-12T16:52:06Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 0dfa0cdca5de23b2e9515775a14145a54edc6d52 on claude/roadmap-integration.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.77/Silverspot.ipa",
+          "size": 270149679,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.1.1000",
+          "buildVersion": "75",
+          "date": "2026-12-12T10:51:21Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 5d4d1e4654125db48d7d514ce4a8ea2908d0e4bf on claude/roadmap-integration.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.75/Silverspot.ipa",
+          "size": 270103107,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.1000",
           "buildVersion": "59",
