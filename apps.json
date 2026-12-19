@@ -5,7 +5,7 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-906680784.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-907167943.png",
   "apps": [
     {
       "name": "Silverspot",
@@ -13,12 +13,21 @@
       "developerName": "sytsu",
       "subtitle": "Steam, on iOS.",
       "localizedDescription": "Steam, on iOS.",
-      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-906680784.png",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-907167943.png",
       "tintColor": "#8E8E93",
       "category": "utilities",
       "website": "https://github.com/sytsu/Silverspot",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.1.1000",
+          "buildVersion": "86",
+          "date": "2026-12-19T18:24:40Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 90528e8c7265b878c6cd4c8563ada17e49b00308 on claude/roadmap-integration.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.86/Silverspot.ipa",
+          "size": 270214631,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.1000",
           "buildVersion": "85",
