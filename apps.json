@@ -5,7 +5,7 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-893297097.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-906680784.png",
   "apps": [
     {
       "name": "Silverspot",
@@ -13,12 +13,30 @@
       "developerName": "sytsu",
       "subtitle": "Steam, on iOS.",
       "localizedDescription": "Steam, on iOS.",
-      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-893297097.png",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-906680784.png",
       "tintColor": "#8E8E93",
       "category": "utilities",
       "website": "https://github.com/sytsu/Silverspot",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.1.1000",
+          "buildVersion": "85",
+          "date": "2026-12-19T16:12:56Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from 08b0ad199d177f206a25503aed89a2792e35b3da on claude/roadmap-integration.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.85/Silverspot.ipa",
+          "size": 270209609,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.1.1000",
+          "buildVersion": "84",
+          "date": "2026-12-19T14:22:41Z",
+          "localizedDescription": "Silverspot on BCD 0.1.1000, unsigned: sign it with SideStore, AltStore or LiveContainer. Built from be9e6fc45c85eff8834d9eaf5f18f7796878a01d on claude/roadmap-integration.",
+          "downloadURL": "https://github.com/sytsu/Silverspot/releases/download/v0.1.1000.84/Silverspot.ipa",
+          "size": 270186693,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.1000",
           "buildVersion": "83",
