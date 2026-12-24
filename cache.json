@@ -409,5 +409,25 @@
    "NSPhotoLibraryAddUsageDescription": "BCD saves the screenshots you take in a game to your photo library. It never reads your photos."
   },
   "version": "1.1000.97"
+ },
+ "931237444": {
+  "buildVersion": "6.1.0",
+  "bundleIdentifier": "com.air-devs.air",
+  "entitlements": [
+   "com.apple.developer.kernel.extended-virtual-addressing",
+   "com.apple.developer.kernel.increased-memory-limit",
+   "com.apple.private.memorystatus",
+   "com.apple.private.security.container-required",
+   "get-task-allow",
+   "jb.pmap_cs.custom_trust"
+  ],
+  "icon": "icons/com.air-devs.air-931237444.png",
+  "minOSVersion": "14.0",
+  "name": "Cherry Launcher",
+  "privacy": {
+   "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+   "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+  },
+  "version": "6.1.0"
  }
 }

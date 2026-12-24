@@ -5,8 +5,45 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.silverspot-917713063.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.air-devs.air-931237444.png",
   "apps": [
+    {
+      "name": "Cherry Launcher",
+      "bundleIdentifier": "com.air-devs.air",
+      "developerName": "sytsu",
+      "subtitle": "一个强大的 iOS 端 Minecraft Java 版启动器，基于 Amethyst iOS 进行深度重制，为 iOS 用户提供良好的体验。",
+      "localizedDescription": "一个强大的 iOS 端 Minecraft Java 版启动器，基于 Amethyst iOS 进行深度重制，为 iOS 用户提供良好的体验。",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.air-devs.air-931237444.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "website": "https://github.com/sytsu/Cherry-Launcher",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.1.0",
+          "buildVersion": "6.1.0",
+          "date": "2026-12-24T00:02:10Z",
+          "localizedDescription": "Minecraft: Java Edition launcher for iPhone and iPad. A fork of Air, with Amethyst's interface back.\n\n- Amethyst's sidebar, News, Profiles and Play bar, on both iPhone and iPad\n- Air's features in the sidebar: Instances, Download, Multiplayer and AI\n- Mods, shaders, resource packs, data packs and worlds are managed from each profile\n- Version lists come from Mojang first, with a second source if that fails\n- Downloading Minecraft needs a Microsoft account that owns the game\n\nNeeds iOS 14 or later and JIT. It uses the same bundle ID as Air, so it installs over Air and keeps its data.\n\nSome screens that came from Air still have Chinese-only text.",
+          "downloadURL": "https://github.com/sytsu/Cherry-Launcher/releases/download/v6.1.0/CherryLauncher-6.1.0-ios.ipa",
+          "size": 237633217,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.memorystatus",
+          "com.apple.private.security.container-required",
+          "get-task-allow",
+          "jb.pmap_cs.custom_trust"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Air uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+          "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
+        }
+      }
+    },
     {
       "name": "Silverspot",
       "bundleIdentifier": "com.sytsu.silverspot",
