@@ -5,8 +5,45 @@
   "description": "Built automatically from the IPA files in sytsu's GitHub releases.",
   "website": "https://github.com/sytsu",
   "tintColor": "#8E8E93",
-  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.huami.gestultx-950657401.png",
+  "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.cherry-952910250.png",
   "apps": [
+    {
+      "name": "Cherry",
+      "bundleIdentifier": "com.sytsu.cherry",
+      "developerName": "sytsu",
+      "subtitle": "Minecraft: Java Edition launcher for iPhone and iPad. A fork of Air, with Amethyst's interface back.",
+      "localizedDescription": "Minecraft: Java Edition launcher for iPhone and iPad. A fork of Air, with Amethyst's interface back.",
+      "iconURL": "https://raw.githubusercontent.com/sytsu/source/main/icons/com.sytsu.cherry-952910250.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities",
+      "website": "https://github.com/sytsu/Cherry-Launcher",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.2.0",
+          "buildVersion": "6.2.0",
+          "date": "2026-12-27T15:19:18Z",
+          "localizedDescription": "**Coming from 6.1.0? Copy your worlds first.** Cherry has a new bundle ID (`com.sytsu.cherry`), so iOS installs it as a separate app that starts empty. Copy your worlds and settings across before you delete the old app.\n\n### Fixed\n- Minecraft 26.4.1 crashing at launch, when it tried to load a Mac menu bar library that iOS blocks\n- Exporting modpacks in MultiMC format, and errors while importing modpacks\n- Cancelling a modpack export showing an error in English\n- Cut-off labels, tabs and badges\n\n### Changed\n- Cherry Launcher is now called Cherry\n- The app's remaining Chinese-only text is now in English\n- The icon has a plain white background, and the old Amethyst icons are gone\n\nNeeds iOS 14 or later and JIT. Downloading Minecraft needs a Microsoft account that owns the game.\n\n**Full changelog**: https://github.com/sytsu/Cherry-Launcher/compare/v6.1.0...v6.2.0",
+          "downloadURL": "https://github.com/sytsu/Cherry-Launcher/releases/download/v6.2.0/Cherry-6.2.0-ios.ipa",
+          "size": 237532223,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.memorystatus",
+          "com.apple.private.security.container-required",
+          "get-task-allow",
+          "jb.pmap_cs.custom_trust"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Cherry uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+          "NSMicrophoneUsageDescription": "Cherry uses the microphone to enable support for voice chat mods."
+        }
+      }
+    },
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",

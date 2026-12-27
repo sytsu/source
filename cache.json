@@ -444,5 +444,25 @@
    "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
   },
   "version": "1.2.4"
+ },
+ "952910250": {
+  "buildVersion": "6.2.0",
+  "bundleIdentifier": "com.sytsu.cherry",
+  "entitlements": [
+   "com.apple.developer.kernel.extended-virtual-addressing",
+   "com.apple.developer.kernel.increased-memory-limit",
+   "com.apple.private.memorystatus",
+   "com.apple.private.security.container-required",
+   "get-task-allow",
+   "jb.pmap_cs.custom_trust"
+  ],
+  "icon": "icons/com.sytsu.cherry-952910250.png",
+  "minOSVersion": "14.0",
+  "name": "Cherry",
+  "privacy": {
+   "NSLocalNetworkUsageDescription": "Cherry uses the local network to find and communicate with AltServer and LAN servers, and to enable multiplayer connectivity via Terracotta (compatible with HMCL/FCL/ZL2).",
+   "NSMicrophoneUsageDescription": "Cherry uses the microphone to enable support for voice chat mods."
+  },
+  "version": "6.2.0"
  }
 }
