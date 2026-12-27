@@ -429,5 +429,20 @@
    "NSMicrophoneUsageDescription": "Air uses the microphone to enable support for voice chat mods."
   },
   "version": "6.1.0"
+ },
+ "950657401": {
+  "buildVersion": "12230121",
+  "bundleIdentifier": "com.huami.gestultx",
+  "entitlements": [
+   "com.apple.security.application-groups"
+  ],
+  "icon": "icons/com.huami.gestultx-950657401.png",
+  "minOSVersion": "26.0",
+  "name": "GestaltX",
+  "privacy": {
+   "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+   "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+  },
+  "version": "1.2.4"
  }
 }
